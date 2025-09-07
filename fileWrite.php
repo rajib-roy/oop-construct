@@ -22,6 +22,7 @@
  }
 
 $rajib = new FileWrite();
-$rajib->write('Bipasha is my wife and my child name is Bivan');
+$rajib->write('Hello world');
 
  ?>
+
